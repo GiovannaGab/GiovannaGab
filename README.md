@@ -8,7 +8,7 @@ Transformando qualidade em confiança através de testes, análise crítica e co
 
 ## 👩‍💻 Sobre mim
 
-Sou profissional da área de **Qualidade de Software**, com experiência em testes manuais, testes regressivos, validação de aplicações web, análise de requisitos, documentação de cenários de teste e identificação de falhas.
+Sou profissional da área de **Qualidade de Software**, com mais de 3 anos de experiência trabalhando com suporte de software em testes manuais, testes regressivos, validação de aplicações web, análise de requisitos, documentação de cenários de teste e identificação de falhas.
 
 Tenho vivência com suporte operacional, investigação de bugs, validação de APIs e acompanhamento de entregas em ambientes corporativos.
 
@@ -34,10 +34,12 @@ Evoluir como **QA Automation Engineer**, fortalecendo minhas habilidades em auto
 * Testes regressivos
 * Testes exploratórios
 * Validação de APIs
-* Documentação de cenários de teste
+* Criação de cenários de teste
+* Cenários de Teste em BDD
 * Reporte e acompanhamento de bugs
 * Análise de requisitos
 * Suporte e troubleshooting
+* Validação SQL
 * Validação de aplicações web
 * Apoio em processos de melhoria contínua
 
@@ -49,8 +51,8 @@ Evoluir como **QA Automation Engineer**, fortalecendo minhas habilidades em auto
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge\&logo=cypress\&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge\&logo=playwright\&logoColor=white)
+![REST Assured](https://img.shields.io/badge/REST%20Assured-6DB33F?style=for-the-badge&logo=java&logoColor=white)
+![CTFL](https://img.shields.io/badge/CTFL-ISTQB-0066CC?style=for-the-badge&logo=checkmarx&logoColor=white)
 
 ### Desenvolvimento e Banco de Dados
 
@@ -70,7 +72,7 @@ Evoluir como **QA Automation Engineer**, fortalecendo minhas habilidades em auto
 
 ### 🧪 QA Test Cases
 
-Repositório com exemplos de casos de teste, cenários funcionais, testes regressivos e documentação de validação.
+Cenários BDD, suítes de regressão e documentação de validação de software.
 
 ### 🔗 API Testing with Postman
 
@@ -82,7 +84,7 @@ Projeto de automação web com Cypress, cobrindo fluxos como login, cadastro e v
 
 ### 🐞 Bug Report Examples
 
-Exemplos de reporte de bugs com severidade, prioridade, evidências, resultado esperado e resultado obtido.
+Exemplos profissionais de reporte de bugs com evidências, severidade e análise de troubleshooting.
 
 ---
 
@@ -90,10 +92,9 @@ Exemplos de reporte de bugs com severidade, prioridade, evidências, resultado e
 
 ```js
 const estudosAtuais = {
-  automacao: ["Selenium", "Cypress", "Playwright"],
+  automacao: ["Cypress",],
   linguagem: ["Java", "JavaScript"],
   apiTesting: ["Postman", "REST APIs"],
-  devops: ["GitHub Actions", "CI/CD"],
   carreira: ["Inglês técnico", "QA internacional"]
 };
 ```
