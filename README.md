@@ -116,9 +116,9 @@ const estudosAtuais = {
 
 ## 📊 GitHub Stats
 
-![Giovanna GitHub stats](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO\&show_icons=true\&theme=tokyonight)
+![Giovanna GitHub stats](https://github-readme-stats.vercel.app/api?username=GiovannaGab\&show_icons=true\&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO\&layout=compact\&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GiovannaGab\&layout=compact\&theme=tokyonight)
 
 ---
 
